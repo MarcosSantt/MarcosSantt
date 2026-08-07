@@ -45,8 +45,8 @@ O arsenal técnico que utilizo para transformar ideias em plataformas tangíveis
 *Estatísticas customizadas com a paleta de cores oficial do meu portfólio.*
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MarcosSantt&show_icons=true&bg_color=EAF3F9&title_color=0284C7&text_color=0F172A&icon_color=F59E0B&border_color=0F172A&hide_border=false" alt="Estatísticas do GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarcosSantt&layout=compact&langs_count=6&bg_color=EAF3F9&title_color=0284C7&text_color=0F172A&border_color=0F172A&hide_border=false" alt="Linguagens Mais Usadas" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MarcosSantt&show_icons=true&bg_color=EAF3F9&title_color=0284C7&text_color=0F172A&icon_color=F59E0B&border_color=0F172A&hide_border=false&v=1" alt="Estatísticas do GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarcosSantt&layout=compact&langs_count=6&bg_color=EAF3F9&title_color=0284C7&text_color=0F172A&border_color=0F172A&hide_border=false&v=1" alt="Linguagens Mais Usadas" />
 </p>
 
 ---
