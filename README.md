@@ -1,11 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/render?type=waving&color=0284C7&height=200&section=header&text=Marcos%20Eduardo&fontSize=60&fontAlignY=35&desc=Desenvolvedor%20%7C%20Estrategista%20%7C%20Estudante%20de%20ADS&descAlignY=55&descSize=20&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0284C7&height=200&section=header&text=Marcos%20Eduardo&fontSize=60&fontAlignY=35&desc=Desenvolvedor%20%7C%20Estrategista%20%7C%20Estudante%20de%20ADS&descAlignY=55&descSize=20&fontColor=ffffff" alt="Header" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=22&duration=3000&pause=1000&color=0284C7&center=true&vCenter=true&width=600&lines=Unindo+precisão+técnica+e+toque+humano;Software+como+Multiplicador+de+Resultados;Automação+Empresarial+e+IoT;Trabalhando+código+limpo+e+estratégia" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=22&duration=3000&pause=1000&color=0284C7&center=true&vCenter=true&width=600&lines=Unindo+precisao+tecnica+e+toque+humano;Software+como+Multiplicador;Automacao+Empresarial+e+IoT;Trabalhando+codigo+limpo" alt="Typing Animation" />
 </p>
 
 <p align="center">
