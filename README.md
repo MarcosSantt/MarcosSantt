@@ -1,7 +1,13 @@
-# ⚡ Bem Vindo Ao Meu Perfil!
+# ⚡ Bem-vindo ao meu ecossistema digital!
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/render?type=glitch&color=00d4ff&height=200&section=header&text=Marcos%20Santt&fontSize=70&animation=fadeIn" />
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Desenvolvedor+focado+em+Alta+Performance;Soluções+rápidas+como+um+relâmpago;Transformando+ideias+em+realidade+digital" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
@@ -11,45 +17,48 @@
 ---
 
 ### 🌩️ Sobre Mim
-Desenvolvedor focado em alta performance e soluções rápidas como um relâmpago. Busco sempre aprender novas tecnologias e superar desafios complexos.
+Sou um desenvolvedor focado em criar soluções eficientes e de alta performance. Movido a desafios complexos e código limpo, busco sempre estar na vanguarda das novas tecnologias.
 
-- ⚡ **Energia atual:** Explorando novas fronteiras no desenvolvimento.
-- ⚡ **Foco:** Código limpo, rápido e eficiente.
-- ⚡ **Meta:** Transformar ideias em realidade digital com precisão.
+- 🎯 **Foco atual:** Aperfeiçoar arquiteturas escaláveis e interfaces dinâmicas.
+- 💡 **Filosofia:** Escrever código que não apenas funcione, mas que impressione pela velocidade.
+- 🚀 **Objetivo:** Contribuir para projetos inovadores que causem impacto real.
 
 ---
 
 ### 🛠️ Arsenal Tecnológico
-As ferramentas que uso para conduzir essa energia:
+As ferramentas que utilizo para conduzir e materializar essa energia:
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,html,css,react,nodejs,git&theme=dark" alt="Minhas Habilidades" />
+  </a>
 </p>
 
 ---
 
-### 📊 Painel de Controle (GitHub Stats)
+### 📊 Painel de Controle
+Monitorando a energia do meu código em tempo real:
+
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MarcosSantt&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=00d4ff"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarcosSantt&layout=compact&langs_count=7&theme=tokyonight&border_color=00d4ff"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=MarcosSantt&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=00d4ff&hide_border=true" alt="Estatísticas do GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarcosSantt&layout=compact&langs_count=6&theme=tokyonight&border_color=00d4ff&hide_border=true" alt="Linguagens Mais Usadas" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MarcosSantt&theme=tokyonight&border_color=00d4ff&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
 
 ### 📫 Conecte-se comigo
-Vamos trocar uma ideia na velocidade da luz?
+Vamos trocar uma ideia na velocidade da luz? 
 
-<p align="left">
+<p align="center">
   <a href="https://linkedin.com/in/SEU-PERFIL" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="marcoseduardo07666@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:marcoseduardo07666@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
