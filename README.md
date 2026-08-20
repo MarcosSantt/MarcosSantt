@@ -26,7 +26,7 @@ O arsenal técnico que utilizo para transformar ideias em plataformas tangíveis
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,html,css,mysql,nodejs,git,linux&theme=light" alt="Minhas Habilidades" />
+    <img src="https://skillicons.dev/icons?i=py,js,docker,html,css,mysql,nodejs,git,linux&theme=light" alt="Minhas Habilidades" />
   </a>
 </p>
 
