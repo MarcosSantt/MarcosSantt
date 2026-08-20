@@ -16,7 +16,7 @@
 Nasci em São Paulo, atualmente moro em **Atibaia, SP** (20 anos), e estou no **4º semestre de Análise e Desenvolvimento de Sistemas (ADS)**. Meu foco vai muito além de apenas escrever código: eu crio tecnologia para resolver dores reais.
 
 - 🗣️ **Meu Diferencial:** Não sou apenas um dev. Tenho habilidades de vendas, copywriting e comunicação. Sei traduzir "tecniquês" em valor de negócio para o cliente.
-- 🎯 **Foco Atual:** Automação empresarial, Back-end escalável, plataformas com IoT e criação de produtos digitais (SaaS).
+- 🎯 **Foco Atual:** Automação empresarial, Back-end escalável, Criação de sites empresariais e Criação de Produtos Digitais (SaaS).
 - 🚀 **Visão de Futuro:** Escrever as linhas de código que comandam as máquinas do mundo real e usar a IA para escalar lucros empresariais.
 
 ---
